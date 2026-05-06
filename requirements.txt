@@ -1,0 +1,9 @@
+cobra
+gymnasium
+numpy
+pandas
+sb3-contrib
+stable-baselines3
+torch
+tqdm
+wandb

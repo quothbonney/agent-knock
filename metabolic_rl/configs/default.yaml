@@ -1,0 +1,33 @@
+world_model:
+  architecture: "v3"
+  hidden_dim: 128
+  num_layers: 4
+  species_emb_dim: 32
+  dropout: 0.1
+  checkpoint: "models/graph_world_model_v3_best.pth"
+
+env:
+  top_k_candidates: 100
+  max_kos: 5
+  reward_scale: 10.0
+
+rl:
+  total_timesteps: 300000
+  learning_rate: 3e-4
+  n_steps: 2048
+  batch_size: 256
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  ent_coef: 0.03
+  vf_coef: 0.5
+  
+gems:
+  train:
+    - Dictyoglomus_thermophilum_17
+    - Methylophilus_methylotrophus_18
+    - Pelobacter_carbinolicus_19
+
+eval:
+  n_episodes_per_gem: 50
+  eval_freq: 10000
